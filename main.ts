@@ -7,7 +7,7 @@ const dir = isAbsolute(outDir) ? outDir : join(botDir, outDir);
 
 const text = `HOUR 0-6: With your AI assistant, build one booking page: patient picks service, date, time; the page opens WhatsApp to the clinic with the booking pre-filled, and the clinic confirms in one tap. Host free on Netlify. Cost $0.
 HOUR 6-24: Google Maps "dentist [your city]": list 40 independent clinics with no online booking. WhatsApp each owner: "Hi Dr [Name], patients who call [Clinic] after hours get no answer. I built a booking page that WhatsApps you every booking — $100, live in 2 hours, pay only after your first booking. Free 10-min demo today?"
-DAY 2: 10-min Zoom demo per reply; send an invoice, $100 per clinic, payable by bank transfer when the first booking lands. Target 5 yeses from 20 messages. If no, ask: "Know a clinic with no online booking?"
+DAY 2: 10-min Zoom demo per reply; send an invoice, $100 per clinic, payable by bank transfer when the first booking lands. Target 5 yeses from 20 messages. If under 5, message 20 more clinics from the list Day 3 morning before cloning. If no, ask: "Know a clinic with no online booking?"
 DAY 3: Clone the page per clinic (logo, hours, services), go live, collect $100 per clinic by bank transfer on first booking. 5 x $100 = $500. $0 spent.`;
 
 const chars = [...text].length;
